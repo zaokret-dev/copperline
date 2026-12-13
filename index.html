@@ -1,0 +1,705 @@
+<!doctype html>
+<html lang="en-US">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <!--
+    DEMO SITE. Before publishing, replace:
+    - Company name, phone (214) 555-0199, email, address/ZIP
+    - Texas RMP license number M-00000 (required in every Texas plumbing ad, 22 TAC 367.10)
+    - https://www.example.com/ (canonical, Open Graph, JSON-LD, sitemap.xml, robots.txt)
+    - Sample reviews, hours and service claims
+    Photos: Unsplash (Unsplash License). For production, download them and host them locally.
+  -->
+
+  <title>Dallas Plumber, 24/7 Emergency &amp; Slab Leaks | Copperline</title>
+  <meta name="description" content="Licensed Dallas plumber for emergencies, slab leaks, water heaters and drains. Written price before work starts. Call (214) 555-0199, answered 24/7.">
+  <link rel="canonical" href="https://www.example.com/">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <meta name="theme-color" content="#0E2A47">
+  <meta name="geo.region" content="US-TX">
+  <meta name="geo.placename" content="Dallas">
+  <meta name="geo.position" content="32.7767;-96.7970">
+  <meta name="ICBM" content="32.7767, -96.7970">
+
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:site_name" content="Copperline Plumbing Co.">
+  <meta property="og:title" content="Dallas Plumber, Answered 24/7 | Copperline Plumbing Co.">
+  <meta property="og:description" content="Emergency repairs, slab leaks, water heaters and drains across Dallas. A licensed plumber gives you the price in writing before work starts.">
+  <meta property="og:url" content="https://www.example.com/">
+  <meta property="og:image" content="https://images.unsplash.com/photo-1676210134188-4c05dd172f89?auto=format&amp;fit=crop&amp;w=1200&amp;h=630&amp;q=75">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Plumber working on pipes inside a wall">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://images.unsplash.com">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preload" as="image"
+        href="https://images.unsplash.com/photo-1676210134188-4c05dd172f89?auto=format&amp;fit=crop&amp;w=900&amp;h=1000&amp;q=72"
+        imagesrcset="https://images.unsplash.com/photo-1676210134188-4c05dd172f89?auto=format&amp;fit=crop&amp;w=600&amp;h=667&amp;q=72 600w, https://images.unsplash.com/photo-1676210134188-4c05dd172f89?auto=format&amp;fit=crop&amp;w=900&amp;h=1000&amp;q=72 900w, https://images.unsplash.com/photo-1676210134188-4c05dd172f89?auto=format&amp;fit=crop&amp;w=1300&amp;h=1444&amp;q=72 1300w"
+        imagesizes="(max-width: 900px) 100vw, 46vw" fetchpriority="high">
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&amp;family=Barlow:ital,wght@0,400;0,500;0,600;0,700;1,400&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Plumber",
+    "@id": "https://www.example.com/#business",
+    "name": "Copperline Plumbing Co.",
+    "url": "https://www.example.com/",
+    "telephone": "+1-214-555-0199",
+    "email": "service@example.com",
+    "logo": "https://www.example.com/favicon.svg",
+    "image": "https://images.unsplash.com/photo-1676210134188-4c05dd172f89?auto=format&fit=crop&w=1200&q=75",
+    "description": "Licensed residential plumber in Dallas, Texas. 24/7 emergency plumbing, slab leak detection and repair, water heaters, drain and sewer service, repiping, fixtures and gas lines.",
+    "priceRange": "$$",
+    "currenciesAccepted": "USD",
+    "paymentAccepted": "Cash, Credit Card, Check",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Dallas",
+      "addressRegion": "TX",
+      "postalCode": "75201",
+      "addressCountry": "US"
+    },
+    "geo": { "@type": "GeoCoordinates", "latitude": 32.7767, "longitude": -96.797 },
+    "areaServed": [
+      { "@type": "City", "name": "Dallas", "sameAs": "https://en.wikipedia.org/wiki/Dallas" },
+      { "@type": "City", "name": "Highland Park" },
+      { "@type": "City", "name": "University Park" },
+      { "@type": "City", "name": "Richardson" },
+      { "@type": "City", "name": "Garland" },
+      { "@type": "City", "name": "Mesquite" },
+      { "@type": "City", "name": "Irving" },
+      { "@type": "City", "name": "Addison" },
+      { "@type": "City", "name": "Farmers Branch" },
+      { "@type": "City", "name": "Carrollton" },
+      { "@type": "City", "name": "Plano" },
+      { "@type": "City", "name": "Grand Prairie" },
+      { "@type": "City", "name": "Duncanville" },
+      { "@type": "City", "name": "DeSoto" }
+    ],
+    "openingHoursSpecification": [{
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],
+      "opens": "00:00",
+      "closes": "23:59"
+    }],
+    "hasCredential": {
+      "@type": "EducationalOccupationalCredential",
+      "credentialCategory": "license",
+      "name": "Texas Master Plumber License M-00000",
+      "recognizedBy": {
+        "@type": "GovernmentOrganization",
+        "name": "Texas State Board of Plumbing Examiners",
+        "url": "https://tsbpe.texas.gov"
+      }
+    },
+    "hasOfferCatalog": {
+      "@type": "OfferCatalog",
+      "name": "Plumbing services in Dallas, TX",
+      "itemListElement": [
+        { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "24/7 emergency plumbing" } },
+        { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Slab leak detection and repair" } },
+        { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Drain cleaning and sewer line repair" } },
+        { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Burst and frozen pipe repair" } },
+        { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Water heater repair and replacement, tank and tankless" } },
+        { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Whole-house repiping and water line replacement" } },
+        { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Toilet, faucet and fixture installation" } },
+        { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Gas line repair and installation" } }
+      ]
+    }
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      { "@type": "Question", "name": "Do you offer 24/7 emergency plumbing in Dallas?",
+        "acceptedAnswer": { "@type": "Answer", "text": "Yes. Our emergency line is answered around the clock, including weekends and holidays. Call (214) 555-0199 and a person picks up." } },
+      { "@type": "Question", "name": "How much does a plumber cost in Dallas?",
+        "acceptedAnswer": { "@type": "Answer", "text": "Every job is different, so we don't guess over the phone. After finding the problem, your plumber gives you a written price. You decide before any work starts." } },
+      { "@type": "Question", "name": "How do I know if I have a slab leak?",
+        "acceptedAnswer": { "@type": "Answer", "text": "Common signs are a water bill that jumps for no reason, warm spots on the floor, the sound of running water when every tap is off, damp carpet, and new cracks in floors or walls. To check, turn off every tap and watch the leak indicator on your water meter. If it moves, water is going somewhere." } },
+      { "@type": "Question", "name": "Is Copperline Plumbing licensed in Texas?",
+        "acceptedAnswer": { "@type": "Answer", "text": "Yes. We work under Texas Master Plumber license M-00000, issued by the Texas State Board of Plumbing Examiners. You can check any plumber's license at tsbpe.texas.gov." } },
+      { "@type": "Question", "name": "Should I replace my water heater with a tankless one?",
+        "acceptedAnswer": { "@type": "Answer", "text": "Tankless heaters save space and don't run out of hot water, but they cost more to install and can need a larger gas line. Tank heaters cost less up front. We price both for your house so you can compare." } },
+      { "@type": "Question", "name": "What should I do if a pipe bursts?",
+        "acceptedAnswer": { "@type": "Answer", "text": "Shut off the main water valve, turn off the water heater, move valuables away from the water and call us. If water is near outlets or the electrical panel, stay out of the area and call 911." } },
+      { "@type": "Question", "name": "Which areas do you serve?",
+        "acceptedAnswer": { "@type": "Answer", "text": "All of Dallas, plus Highland Park, University Park, Richardson, Garland, Mesquite, Irving, Addison, Farmers Branch, Carrollton, Plano, Grand Prairie, Duncanville and DeSoto." } }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <div class="topbar">
+    <div class="wrap topbar-inner">
+      <p class="topbar-live"><span class="live-dot" aria-hidden="true"></span><span id="dispatch-status">Emergency line answered 24/7</span></p>
+      <p class="topbar-license">Texas Master Plumber License <strong>M-00000</strong></p>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="logo" href="#top" aria-label="Copperline Plumbing Co., back to top">
+        <svg class="logo-mark" viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="14" fill="#0E2A47"/><path d="M16 10v16a12 12 0 0 0 12 12h18" fill="none" stroke="#D08447" stroke-width="9" stroke-linecap="round"/><path d="M46 45c0 0-5 5.6-5 8.6a5 5 0 0 0 10 0c0-3-5-8.6-5-8.6Z" fill="#6AA8FF"/></svg>
+        <span class="logo-text">Copperline<span>Plumbing Co.</span></span>
+      </a>
+
+      <nav class="site-nav" id="site-nav" aria-label="Main">
+        <a href="#services">Services</a>
+        <a href="#dallas">Dallas homes</a>
+        <a href="#area">Service area</a>
+        <a href="#reviews">Reviews</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+
+      <div class="header-actions">
+        <a class="header-phone" href="tel:+12145550199"><span class="header-phone-label">Call 24/7</span><span class="header-phone-number">(214) 555-0199</span></a>
+        <a class="btn btn-cold header-book" href="#book">Book a visit</a>
+        <button class="nav-toggle" type="button" aria-controls="site-nav" aria-expanded="false">
+          <span class="sr-only">Open menu</span>
+          <span class="nav-toggle-bar" aria-hidden="true"></span>
+          <span class="nav-toggle-bar" aria-hidden="true"></span>
+          <span class="nav-toggle-bar" aria-hidden="true"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- HERO -->
+    <section class="hero" id="top">
+      <div class="wrap hero-grid">
+        <div class="hero-copy">
+          <h1>Dallas plumbers who answer at 2&nbsp;a.m.</h1>
+          <p class="hero-lead">Copperline Plumbing fixes leaks, slab leaks, water heaters and clogged drains across Dallas. A licensed plumber gives you the price in writing before any work starts.</p>
+          <div class="hero-actions">
+            <a class="btn btn-hot btn-lg" href="tel:+12145550199">Call (214) 555-0199</a>
+            <a class="btn btn-outline btn-lg" href="#book">Book a visit online</a>
+          </div>
+          <ul class="proof-list">
+            <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>Texas Master Plumber license <span class="nowrap">M-00000</span></span></li>
+            <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>Written price before any work starts</span></li>
+            <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>Same-day visits in most of Dallas</span></li>
+            <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>Background-checked plumbers who clean up</span></li>
+          </ul>
+        </div>
+
+        <div class="hero-visual">
+          <figure class="hero-photo media">
+            <img src="https://images.unsplash.com/photo-1676210134188-4c05dd172f89?auto=format&amp;fit=crop&amp;w=900&amp;h=1000&amp;q=72"
+                 srcset="https://images.unsplash.com/photo-1676210134188-4c05dd172f89?auto=format&amp;fit=crop&amp;w=600&amp;h=667&amp;q=72 600w, https://images.unsplash.com/photo-1676210134188-4c05dd172f89?auto=format&amp;fit=crop&amp;w=900&amp;h=1000&amp;q=72 900w, https://images.unsplash.com/photo-1676210134188-4c05dd172f89?auto=format&amp;fit=crop&amp;w=1300&amp;h=1444&amp;q=72 1300w"
+                 sizes="(max-width: 900px) 100vw, 46vw"
+                 width="900" height="1000" fetchpriority="high" decoding="async"
+                 alt="Plumber working on water pipes inside an open wall">
+          </figure>
+
+          <div class="triage" id="triage">
+            <h2 class="triage-question">Is water leaking right now?</h2>
+            <div class="triage-choices">
+              <button class="triage-btn triage-hot" type="button" data-triage="yes" aria-expanded="false" aria-controls="triage-yes">Yes, it's leaking</button>
+              <button class="triage-btn triage-cold" type="button" data-triage="no" aria-expanded="false" aria-controls="triage-no">No, I want to book</button>
+            </div>
+
+            <div class="triage-panel" id="triage-yes" hidden tabindex="-1">
+              <ol class="triage-steps">
+                <li><strong>Shut off the main water valve.</strong> Look where the water line enters the house, in the garage, or in the meter box near the street.</li>
+                <li><strong>If the leak is at the water heater, turn it off.</strong> Gas: set the dial to “Pilot”. Electric: switch off its breaker.</li>
+                <li><strong>Call us.</strong> A person answers, any hour.</li>
+              </ol>
+              <a class="btn btn-hot btn-block btn-lg" href="tel:+12145550199">Call (214) 555-0199</a>
+              <p class="triage-warning">Water near outlets or the electrical panel? Stay out of that room and call 911.</p>
+            </div>
+
+            <div class="triage-panel" id="triage-no" hidden tabindex="-1">
+              <form class="lead-form lead-form-compact" novalidate data-endpoint="">
+                <div class="field">
+                  <label for="q-name">Your name</label>
+                  <input id="q-name" name="name" autocomplete="name" required>
+                </div>
+                <div class="field">
+                  <label for="q-phone">Phone</label>
+                  <input id="q-phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="(214) 555-0123" required>
+                </div>
+                <div class="field">
+                  <label for="q-service">What do you need?</label>
+                  <select id="q-service" name="service" required>
+                    <option value="">Choose one</option>
+                    <option>Water heater</option>
+                    <option>Drain or sewer</option>
+                    <option>Slab leak or hidden leak</option>
+                    <option>Toilet, faucet or fixture</option>
+                    <option>Repiping or water line</option>
+                    <option>Gas line</option>
+                    <option>Something else</option>
+                  </select>
+                </div>
+                <button class="btn btn-cold btn-block" type="submit">Request a call back</button>
+                <p class="form-status" role="status" aria-live="polite"></p>
+              </form>
+            </div>
+
+            <p class="triage-foot" id="office-status">Office: Mon–Sat, 7 a.m.–7 p.m. Emergency line: 24/7.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- HOW A VISIT WORKS -->
+    <section class="section section-paper" id="how" aria-labelledby="how-title">
+      <div class="wrap">
+        <h2 class="section-title" id="how-title">How a visit works</h2>
+        <ol class="visit-steps">
+          <li>
+            <span class="visit-num" aria-hidden="true">1</span>
+            <h3>You call or book online</h3>
+            <p>A dispatcher in Dallas answers, asks what's happening and gives you an arrival window. Emergencies go to the front of the line.</p>
+          </li>
+          <li>
+            <span class="visit-num" aria-hidden="true">2</span>
+            <h3>You get a written price</h3>
+            <p>Your plumber finds the cause, explains your options and writes down the price. Nothing starts until you say yes.</p>
+          </li>
+          <li>
+            <span class="visit-num" aria-hidden="true">3</span>
+            <h3>We fix it and clean up</h3>
+            <p>Shoe covers on, work area covered, old parts hauled away. You get the warranty and the invoice in writing.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- SERVICES -->
+    <section class="section" id="services" aria-labelledby="services-title">
+      <div class="wrap">
+        <div class="section-head">
+          <h2 class="section-title" id="services-title">Plumbing services in Dallas</h2>
+          <p class="section-intro">Colors work like your taps. Red jobs shouldn't wait until tomorrow. Blue jobs can be booked when it suits you.</p>
+        </div>
+
+        <div class="service-groups">
+          <div class="service-group service-group-hot">
+            <h3 class="group-title">Call today</h3>
+            <ul class="service-list">
+              <li class="service">
+                <figure class="service-thumb media"><img src="https://images.unsplash.com/photo-1749532125405-70950966b0e5?auto=format&amp;fit=crop&amp;w=300&amp;h=225&amp;q=70" width="300" height="225" loading="lazy" decoding="async" alt="Plumber repairing pipes in a bathroom"></figure>
+                <div class="service-body">
+                  <h4>24/7 emergency plumbing</h4>
+                  <p>Burst pipes, water through the ceiling, a sewer backup or no water at all. Nights, weekends and holidays.</p>
+                  <a class="service-link" href="tel:+12145550199">Call (214) 555-0199</a>
+                </div>
+              </li>
+              <li class="service">
+                <figure class="service-thumb service-thumb-art" aria-hidden="true">
+                  <svg viewBox="0 0 120 90"><rect width="120" height="90" fill="#16375A"/><rect x="10" y="34" width="100" height="10" fill="#9DB0C4"/><rect x="0" y="44" width="120" height="46" fill="#7A5233"/><path d="M0 58q15-5 30 0t30 0 30 0 30 0M0 72q15-5 30 0t30 0 30 0 30 0" stroke="#5E3E26" stroke-width="2" fill="none"/><path d="M8 54h104" stroke="#3F7FE6" stroke-width="5" stroke-linecap="round"/><circle cx="62" cy="54" r="7" fill="#E0463A"/><path d="M58 34l4 6 3-6" stroke="#16375A" stroke-width="2" fill="none"/><path d="M40 34l20-22 20 22" stroke="#fff" stroke-width="2.5" fill="none"/></svg>
+                </figure>
+                <div class="service-body">
+                  <h4>Slab leak detection &amp; repair</h4>
+                  <p>We find leaks under your foundation with electronic listening gear, then repair or reroute the line with as little digging as possible.</p>
+                  <a class="service-link" href="#book" data-service="Slab leak or hidden leak">Book leak detection</a>
+                </div>
+              </li>
+              <li class="service">
+                <figure class="service-thumb media"><img src="https://images.unsplash.com/photo-1676210133055-eab6ef033ce3?auto=format&amp;fit=crop&amp;w=300&amp;h=225&amp;q=70" width="300" height="225" loading="lazy" decoding="async" alt="Plumber working on drain pipes under a sink cabinet"></figure>
+                <div class="service-body">
+                  <h4>Drain cleaning &amp; sewer lines</h4>
+                  <p>Clogged sinks, slow showers and main line backups. Camera inspection shows you the problem before we fix it.</p>
+                  <a class="service-link" href="#book" data-service="Drain or sewer">Book drain service</a>
+                </div>
+              </li>
+              <li class="service">
+                <figure class="service-thumb media"><img src="https://images.unsplash.com/photo-1768321913920-d3ac011e0683?auto=format&amp;fit=crop&amp;w=300&amp;h=225&amp;q=70" width="300" height="225" loading="lazy" decoding="async" alt="Exposed water pipes inside a wall"></figure>
+                <div class="service-body">
+                  <h4>Burst &amp; frozen pipes</h4>
+                  <p>When a Texas freeze hits, we thaw lines safely, repair splits and insulate the pipes most likely to freeze again.</p>
+                  <a class="service-link" href="tel:+12145550199">Call (214) 555-0199</a>
+                </div>
+              </li>
+            </ul>
+          </div>
+
+          <div class="service-group service-group-cold">
+            <h3 class="group-title">Book when it suits you</h3>
+            <ul class="service-list">
+              <li class="service">
+                <figure class="service-thumb media"><img src="https://images.unsplash.com/photo-1676210134190-3f2c0d5cf58d?auto=format&amp;fit=crop&amp;w=300&amp;h=225&amp;q=70" width="300" height="225" loading="lazy" decoding="async" alt="Plumber servicing a home water heater"></figure>
+                <div class="service-body">
+                  <h4>Water heaters, tank &amp; tankless</h4>
+                  <p>Repair, flushing and replacement for gas and electric heaters, including attic installs with a proper drain pan.</p>
+                  <a class="service-link" href="#book" data-service="Water heater">Book water heater service</a>
+                </div>
+              </li>
+              <li class="service">
+                <figure class="service-thumb media"><img src="https://images.unsplash.com/photo-1768321918210-a775e4c88f08?auto=format&amp;fit=crop&amp;w=300&amp;h=225&amp;q=70" width="300" height="225" loading="lazy" decoding="async" alt="New plumbing lines inside an open wall"></figure>
+                <div class="service-body">
+                  <h4>Repiping &amp; water lines</h4>
+                  <p>Whole-house PEX or copper repipes and new lines from the meter, for older homes with rusty water or repeat leaks.</p>
+                  <a class="service-link" href="#book" data-service="Repiping or water line">Get a repipe price</a>
+                </div>
+              </li>
+              <li class="service">
+                <figure class="service-thumb media"><img src="https://images.unsplash.com/photo-1784790601912-b30717b805b8?auto=format&amp;fit=crop&amp;w=300&amp;h=225&amp;q=70" width="300" height="225" loading="lazy" decoding="async" alt="Modern kitchen faucet running into a double sink"></figure>
+                <div class="service-body">
+                  <h4>Toilets, faucets &amp; fixtures</h4>
+                  <p>Running toilets, dripping faucets, garbage disposals and new fixtures you bought yourself. Installed level and leak-free.</p>
+                  <a class="service-link" href="#book" data-service="Toilet, faucet or fixture">Book fixture work</a>
+                </div>
+              </li>
+              <li class="service">
+                <figure class="service-thumb media"><img src="https://images.unsplash.com/photo-1650551182991-b07558247564?auto=format&amp;fit=crop&amp;w=300&amp;h=225&amp;q=70" width="300" height="225" loading="lazy" decoding="async" alt="Pipes and shut-off valves in a utility room"></figure>
+                <div class="service-body">
+                  <h4>Gas line repair &amp; installation</h4>
+                  <p>Lines for ranges, dryers, water heaters and outdoor kitchens, pressure-tested and permitted. Smell gas? Leave first, then call 911 or Atmos Energy.</p>
+                  <a class="service-link" href="#book" data-service="Gas line">Book gas line work</a>
+                </div>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- DALLAS-SPECIFIC -->
+    <section class="section section-ink" id="dallas" aria-labelledby="dallas-title">
+      <div class="wrap dallas-grid">
+        <div>
+          <h2 class="section-title" id="dallas-title">Plumbing problems that come with a Dallas house</h2>
+          <p class="section-intro">Our soil, water and weather are hard on pipes. These are the jobs we see every week.</p>
+          <dl class="local-issues">
+            <div>
+              <dt>Slab leaks from shifting clay</dt>
+              <dd>Most Dallas homes sit on a concrete slab over clay soil that swells when wet and shrinks in drought. That movement can crack the water lines under the floor.</dd>
+            </div>
+            <div>
+              <dt>Scale from hard water</dt>
+              <dd>Minerals in North Texas water build up inside water heaters, faucets and shower valves. A yearly flush keeps a tank heater working longer.</dd>
+            </div>
+            <div>
+              <dt>Pipes that weren't built for freezes</dt>
+              <dd>Hard freezes are rare here, so many homes have pipes in outside walls and attics. The February 2021 storm showed what happens when they freeze.</dd>
+            </div>
+            <div>
+              <dt>Water heaters in the attic</dt>
+              <dd>A leaking attic tank comes through the ceiling. A drain pan, a working overflow line and a yearly check prevent most of that damage.</dd>
+            </div>
+          </dl>
+        </div>
+
+        <figure class="slab-figure">
+          <svg class="slab-diagram" viewBox="0 0 520 400" role="img" aria-labelledby="slab-title slab-desc">
+            <title id="slab-title">How a slab leak happens</title>
+            <desc id="slab-desc">A house sits on a concrete slab over clay soil. The soil swells and shrinks, and a water line under the slab cracks and leaks.</desc>
+            <path d="M120 150 L260 64 L400 150" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linejoin="round"/>
+            <rect x="140" y="150" width="240" height="94" fill="none" stroke="#FFFFFF" stroke-width="4"/>
+            <rect x="240" y="184" width="40" height="60" fill="none" stroke="#FFFFFF" stroke-width="3"/>
+            <rect x="166" y="174" width="44" height="36" fill="none" stroke="#FFFFFF" stroke-width="3"/>
+            <rect x="310" y="174" width="44" height="36" fill="none" stroke="#FFFFFF" stroke-width="3"/>
+            <rect x="96" y="244" width="328" height="24" fill="#A9BACB"/>
+            <path d="M262 244 l-6 9 7 5 -5 10" fill="none" stroke="#0E2A47" stroke-width="2.5"/>
+            <rect x="0" y="268" width="520" height="132" fill="#7A5233"/>
+            <path d="M0 300q32-10 65 0t65 0 65 0 65 0 65 0 65 0 65 0 65 0M0 340q32-10 65 0t65 0 65 0 65 0 65 0 65 0 65 0 65 0M0 378q32-10 65 0t65 0 65 0 65 0 65 0 65 0 65 0 65 0" fill="none" stroke="#5E3E26" stroke-width="3"/>
+            <path d="M40 290 H480" stroke="#3F7FE6" stroke-width="10" stroke-linecap="round"/>
+            <path d="M190 290 V256 M350 290 V256" stroke="#3F7FE6" stroke-width="8" stroke-linecap="round"/>
+            <circle cx="268" cy="290" r="15" fill="#E0463A"/>
+            <path d="M268 312c-4 6-7 10-7 13a7 7 0 0 0 14 0c0-3-3-7-7-13Z" fill="#6AA8FF"/>
+            <path d="M292 330c-3 4-5 7-5 9a5 5 0 0 0 10 0c0-2-2-5-5-9Z" fill="#6AA8FF"/>
+            <path d="M58 366 V318 M50 328 l8-10 8 10" fill="none" stroke="#FFE3C9" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M462 318 V366 M454 356 l8 10 8-10" fill="none" stroke="#FFE3C9" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+            <g font-family="Barlow, Arial, sans-serif" font-size="17" fill="#FFFFFF" font-weight="600">
+              <text x="434" y="236">Concrete</text>
+              <text x="434" y="256">slab</text>
+              <text x="300" y="318" fill="#FFD2CC">Cracked water line</text>
+              <text x="20" y="392" fill="#FFE3C9">Clay swells when wet</text>
+              <text x="318" y="392" fill="#FFE3C9">and shrinks in drought</text>
+            </g>
+          </svg>
+          <figcaption>Signs of a slab leak: a higher water bill, warm spots on the floor, running water you can hear with every tap off.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- PROBLEM FINDER -->
+    <section class="section" id="help" aria-labelledby="help-title">
+      <div class="wrap">
+        <div class="section-head">
+          <h2 class="section-title" id="help-title">What's going on? Get a straight answer.</h2>
+          <p class="section-intro">Pick what you're seeing. You'll get the usual cause, what to do right now, and whether it can wait.</p>
+        </div>
+        <div class="finder">
+          <div class="finder-options" role="group" aria-label="Choose your plumbing problem">
+            <button type="button" class="finder-chip" data-problem="flood" aria-pressed="false">Water on the floor or ceiling</button>
+            <button type="button" class="finder-chip" data-problem="nohot" aria-pressed="false">No hot water</button>
+            <button type="button" class="finder-chip" data-problem="bill" aria-pressed="false">Water bill jumped</button>
+            <button type="button" class="finder-chip" data-problem="drain" aria-pressed="false">Slow or backed-up drain</button>
+            <button type="button" class="finder-chip" data-problem="smell" aria-pressed="false">Sewer smell</button>
+            <button type="button" class="finder-chip" data-problem="pressure" aria-pressed="false">Low water pressure</button>
+            <button type="button" class="finder-chip" data-problem="frozen" aria-pressed="false">Frozen pipe</button>
+            <button type="button" class="finder-chip" data-problem="gas" aria-pressed="false">I smell gas</button>
+          </div>
+          <div class="finder-result" id="finder-result" aria-live="polite">
+            <p class="finder-empty">Choose a problem to see what it usually means.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- REVIEWS -->
+    <section class="section section-paper" id="reviews" aria-labelledby="reviews-title">
+      <div class="wrap">
+        <h2 class="section-title" id="reviews-title">What Dallas homeowners say</h2>
+        <div class="reviews">
+          <figure class="review">
+            <div class="review-stars" role="img" aria-label="5 out of 5 stars">★★★★★</div>
+            <blockquote><p>Water was coming up through the kitchen tile on a Sunday night. They found the slab leak the next morning and showed us the price before they started.</p></blockquote>
+            <figcaption><strong>Danielle M.</strong> Lake Highlands</figcaption>
+          </figure>
+          <figure class="review">
+            <div class="review-stars" role="img" aria-label="5 out of 5 stars">★★★★★</div>
+            <blockquote><p>Our attic water heater was leaking into the hallway ceiling. New heater, new drain pan, and they hauled the old one out the same afternoon.</p></blockquote>
+            <figcaption><strong>Marcus T.</strong> Lakewood</figcaption>
+          </figure>
+          <figure class="review">
+            <div class="review-stars" role="img" aria-label="5 out of 5 stars">★★★★★</div>
+            <blockquote><p>Three drains backed up at once. He ran a camera down the sewer line, showed me the roots on the screen, and had it cleared that day.</p></blockquote>
+            <figcaption><strong>Rosa G.</strong> Oak Cliff</figcaption>
+          </figure>
+        </div>
+        <p class="demo-note">Sample reviews for this demo. Replace them with real Google reviews before launch.</p>
+      </div>
+    </section>
+
+    <!-- SERVICE AREA -->
+    <section class="section" id="area" aria-labelledby="area-title">
+      <div class="wrap area-grid">
+        <div>
+          <h2 class="section-title" id="area-title">Plumbers across Dallas and nearby cities</h2>
+          <p class="section-intro">Our trucks run all over Dallas every day, from Oak Cliff to Far North Dallas.</p>
+
+          <form class="zip-check" id="zip-check" novalidate>
+            <label for="zip-input">Check your ZIP code</label>
+            <div class="zip-row">
+              <input id="zip-input" name="zip" inputmode="numeric" autocomplete="postal-code" maxlength="5" placeholder="75214">
+              <button class="btn btn-cold" type="submit">Check</button>
+            </div>
+            <p class="zip-result" id="zip-result" role="status" aria-live="polite"></p>
+          </form>
+
+          <div class="area-lists">
+            <div>
+              <h3>Dallas neighborhoods</h3>
+              <ul>
+                <li>Downtown &amp; Uptown</li>
+                <li>Oak Lawn</li>
+                <li>Deep Ellum</li>
+                <li>East Dallas &amp; Lakewood</li>
+                <li>Lake Highlands</li>
+                <li>Preston Hollow</li>
+                <li>North &amp; Far North Dallas</li>
+                <li>Oak Cliff &amp; Bishop Arts</li>
+                <li>Kessler Park</li>
+                <li>Pleasant Grove</li>
+              </ul>
+            </div>
+            <div>
+              <h3>Nearby cities</h3>
+              <ul>
+                <li>Highland Park</li>
+                <li>University Park</li>
+                <li>Richardson</li>
+                <li>Garland</li>
+                <li>Mesquite</li>
+                <li>Irving</li>
+                <li>Addison &amp; Farmers Branch</li>
+                <li>Carrollton</li>
+                <li>Plano</li>
+                <li>Grand Prairie, Duncanville &amp; DeSoto</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        <figure class="area-photo media">
+          <img src="https://images.unsplash.com/photo-1781665790160-f18dd7e5e245?auto=format&amp;fit=crop&amp;w=900&amp;h=1100&amp;q=70"
+               srcset="https://images.unsplash.com/photo-1781665790160-f18dd7e5e245?auto=format&amp;fit=crop&amp;w=600&amp;h=733&amp;q=70 600w, https://images.unsplash.com/photo-1781665790160-f18dd7e5e245?auto=format&amp;fit=crop&amp;w=900&amp;h=1100&amp;q=70 900w"
+               sizes="(max-width: 900px) 100vw, 40vw"
+               width="900" height="1100" loading="lazy" decoding="async"
+               alt="Downtown Dallas skyline lit up at night">
+          <figcaption>Downtown Dallas. Same-day visits in most Dallas ZIP codes.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- BOOK -->
+    <section class="section section-paper" id="book" aria-labelledby="book-title">
+      <div class="wrap book-grid">
+        <div class="book-info">
+          <h2 class="section-title" id="book-title">Book a plumber</h2>
+          <p class="section-intro">Tell us what's going on. During office hours we call back within the hour to set a time.</p>
+          <a class="book-phone" href="tel:+12145550199">(214) 555-0199</a>
+          <dl class="book-facts">
+            <div><dt>Emergency line</dt><dd>24/7, including holidays</dd></div>
+            <div><dt>Office hours</dt><dd>Mon–Sat, 7 a.m.–7 p.m.</dd></div>
+            <div><dt>Email</dt><dd><a href="mailto:service@example.com">service@example.com</a></dd></div>
+            <div><dt>License</dt><dd>Texas Master Plumber M-00000</dd></div>
+          </dl>
+        </div>
+
+        <form class="lead-form lead-form-full" id="book-form" novalidate data-endpoint="">
+          <div class="field-row">
+            <div class="field">
+              <label for="b-name">Your name</label>
+              <input id="b-name" name="name" autocomplete="name" required>
+            </div>
+            <div class="field">
+              <label for="b-phone">Phone</label>
+              <input id="b-phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="(214) 555-0123" required>
+            </div>
+          </div>
+          <div class="field-row">
+            <div class="field">
+              <label for="b-zip">ZIP code</label>
+              <input id="b-zip" name="zip" inputmode="numeric" autocomplete="postal-code" maxlength="5" placeholder="75214">
+            </div>
+            <div class="field">
+              <label for="b-service">What do you need?</label>
+              <select id="b-service" name="service" required>
+                <option value="">Choose one</option>
+                <option>Water heater</option>
+                <option>Drain or sewer</option>
+                <option>Slab leak or hidden leak</option>
+                <option>Toilet, faucet or fixture</option>
+                <option>Repiping or water line</option>
+                <option>Gas line</option>
+                <option>Something else</option>
+              </select>
+            </div>
+          </div>
+          <fieldset class="when">
+            <legend>When should we come?</legend>
+            <label class="pill"><input type="radio" name="when" value="As soon as possible" checked> As soon as possible</label>
+            <label class="pill"><input type="radio" name="when" value="This week"> This week</label>
+            <label class="pill"><input type="radio" name="when" value="I'm flexible"> I'm flexible</label>
+          </fieldset>
+          <div class="field">
+            <label for="b-message">What's happening? <span class="optional">(optional)</span></label>
+            <textarea id="b-message" name="message" rows="4" placeholder="For example: water heater in the attic is 12 years old and leaking from the bottom."></textarea>
+          </div>
+          <button class="btn btn-cold btn-block btn-lg" type="submit">Request a call back</button>
+          <p class="form-status" role="status" aria-live="polite"></p>
+          <p class="form-fine">We only use your number to call about this job. Water leaking right now? Call <a href="tel:+12145550199">(214) 555-0199</a> instead.</p>
+        </form>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section" id="faq" aria-labelledby="faq-title">
+      <div class="wrap faq-wrap">
+        <h2 class="section-title" id="faq-title">Questions Dallas homeowners ask us</h2>
+        <div class="faq">
+          <details>
+            <summary>Do you offer 24/7 emergency plumbing in Dallas?</summary>
+            <p>Yes. Our emergency line is answered around the clock, including weekends and holidays. Call <a href="tel:+12145550199">(214) 555-0199</a> and a person picks up.</p>
+          </details>
+          <details>
+            <summary>How much does a plumber cost in Dallas?</summary>
+            <p>Every job is different, so we don't guess over the phone. After finding the problem, your plumber gives you a written price. You decide before any work starts.</p>
+          </details>
+          <details>
+            <summary>How do I know if I have a slab leak?</summary>
+            <p>Common signs are a water bill that jumps for no reason, warm spots on the floor, the sound of running water when every tap is off, damp carpet, and new cracks in floors or walls. To check, turn off every tap and watch the leak indicator on your water meter. If it moves, water is going somewhere.</p>
+          </details>
+          <details>
+            <summary>Is Copperline Plumbing licensed in Texas?</summary>
+            <p>Yes. We work under Texas Master Plumber license M-00000, issued by the Texas State Board of Plumbing Examiners. You can check any plumber's license at <a href="https://tsbpe.texas.gov" rel="noopener" target="_blank">tsbpe.texas.gov</a>.</p>
+          </details>
+          <details>
+            <summary>Should I replace my water heater with a tankless one?</summary>
+            <p>Tankless heaters save space and don't run out of hot water, but they cost more to install and can need a larger gas line. Tank heaters cost less up front. We price both for your house so you can compare.</p>
+          </details>
+          <details>
+            <summary>What should I do if a pipe bursts?</summary>
+            <p>Shut off the main water valve, turn off the water heater, move valuables away from the water and call us. If water is near outlets or the electrical panel, stay out of the area and call 911.</p>
+          </details>
+          <details>
+            <summary>Which areas do you serve?</summary>
+            <p>All of Dallas, plus Highland Park, University Park, Richardson, Garland, Mesquite, Irving, Addison, Farmers Branch, Carrollton, Plano, Grand Prairie, Duncanville and DeSoto.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- EMERGENCY BAND -->
+    <section class="emergency-band" aria-label="Emergency plumbing">
+      <div class="wrap emergency-inner">
+        <p class="emergency-text">Water where it shouldn't be? We answer 24/7.</p>
+        <a class="btn btn-white btn-lg" href="tel:+12145550199">Call (214) 555-0199</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-grid">
+      <div class="footer-brand">
+        <a class="logo logo-footer" href="#top" aria-label="Copperline Plumbing Co., back to top">
+          <svg class="logo-mark" viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="14" fill="#16375A"/><path d="M16 10v16a12 12 0 0 0 12 12h18" fill="none" stroke="#D08447" stroke-width="9" stroke-linecap="round"/><path d="M46 45c0 0-5 5.6-5 8.6a5 5 0 0 0 10 0c0-3-5-8.6-5-8.6Z" fill="#6AA8FF"/></svg>
+          <span class="logo-text">Copperline<span>Plumbing Co.</span></span>
+        </a>
+        <address>
+          Copperline Plumbing Co.<br>
+          Dallas, TX 75201<br>
+          <a href="tel:+12145550199">(214) 555-0199</a><br>
+          <a href="mailto:service@example.com">service@example.com</a>
+        </address>
+      </div>
+
+      <nav class="footer-nav" aria-label="Footer">
+        <h2>Services</h2>
+        <ul>
+          <li><a href="#services">Emergency plumbing</a></li>
+          <li><a href="#services">Slab leak repair</a></li>
+          <li><a href="#services">Water heaters</a></li>
+          <li><a href="#services">Drains &amp; sewer lines</a></li>
+          <li><a href="#services">Repiping</a></li>
+          <li><a href="#services">Gas lines</a></li>
+        </ul>
+      </nav>
+
+      <div class="footer-hours">
+        <h2>Hours</h2>
+        <p>Emergency line: 24/7<br>Office: Mon–Sat, 7 a.m.–7 p.m.</p>
+        <h2>License</h2>
+        <p>Texas Master Plumber License M-00000<br>Responsible Master Plumber: First Last</p>
+      </div>
+
+      <div class="footer-regulator">
+        <h2>Consumer notice</h2>
+        <p>Regulated by the Texas State Board of Plumbing Examiners<br>7915 Cameron Rd., Austin, TX 78754<br>(512) 936-5200<br><a href="https://tsbpe.texas.gov" rel="noopener" target="_blank">tsbpe.texas.gov</a></p>
+      </div>
+    </div>
+    <div class="wrap">
+      <div class="footer-bottom">
+        <p>© <span id="year">2026</span> Copperline Plumbing Co. Dallas, Texas.</p>
+        <p class="demo-note demo-note-dark">Demo website. Replace the company name, phone, license number, address, hours and sample reviews with real details before publishing. Photos from Unsplash.</p>
+      </div>
+    </div>
+  </footer>
+
+  <div class="mobile-bar" aria-label="Quick contact">
+    <a class="btn btn-hot" href="tel:+12145550199">Call now</a>
+    <a class="btn btn-cold" href="#book">Book a visit</a>
+  </div>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
